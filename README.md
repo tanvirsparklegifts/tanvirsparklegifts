@@ -21,15 +21,12 @@ Based in Bangladesh · Open to remote opportunities and technical collaboration.
 
 | Project | What it demonstrates | Status |
 |---|---|---|
-| [AETHERON AI](https://github.com/tanvirsparklegifts/aetheron-ai) | AI assistant and cloud-agent development | In development |
-| [Aetherium Vault](https://github.com/tanvirsparklegifts/aetherium-vault) · [Live demo](https://tanvirsparklegifts.github.io/aetherium-vault/) | Browser-side PBKDF2 key derivation and AES-256-GCM using the Web Crypto API | Educational prototype |
-| [BLACK LOTUS · NOIR](https://github.com/tanvirsparklegifts/black-lotus-noir) | AI-assisted multilingual investigation experience | Prototype |
+| [AETHERON AI](https://github.com/tanvirsparklegifts/aetheron-ai) | Privacy-first personal AI platform; initial server-side Groq chat adapter and web preview | Early foundation |
+| [Aetherium Vault](https://github.com/tanvirsparklegifts/aetherium-vault) · [Live demo](https://tanvirsparklegifts.github.io/aetherium-vault/) | Browser-side PBKDF2 key derivation and AES-256-GCM using Web Crypto API | Educational prototype |
+| [BLACK LOTUS · NOIR](https://github.com/tanvirsparklegifts/black-lotus-noir) · [Live demo](https://black-lotus-noir.onrender.com) | AI-assisted multilingual investigation and interactive mystery experience | Live early-access prototype |
 | [AERO-X Protocol](https://github.com/tanvirsparklegifts/aero-x-protocol) | Go-based simulation of telemetry state, agent heartbeats and orchestration checks | Architecture prototype |
-| [EliteAxis Global Engine](https://github.com/tanvirsparklegifts/elite-axis-engine) | FastAPI backend foundation and configuration/security checks | Early development |
-
-## Engineering approach
-
-I work in verifiable milestones: clarify requirements, document assumptions, design the system, implement a focused scope, run tests and report limitations. I distinguish working features from simulations, concepts and roadmap items.
+| [EliteAxis Global Engine](https://github.com/tanvirsparklegifts/elite-axis-engine) | FastAPI backend foundation, configuration validation and API tests | Early development |
+| [Technology Portfolio](https://github.com/tanvirsparklegifts/tanvirsparklegifts.github.io) | Public portfolio website, project showcase and professional contact page | Published |
 
 ## Technology
 
@@ -37,6 +34,10 @@ I work in verifiable milestones: clarify requirements, document assumptions, des
 **Frontend & Web:** JavaScript · HTML · CSS · Web Crypto API  
 **Security & Quality:** AES-GCM · PBKDF2 · pytest · Playwright  
 **Delivery:** Git · GitHub Actions · CI fundamentals
+
+## Engineering approach
+
+I work in verifiable milestones: clarify requirements, document assumptions, design the system, implement a focused scope, run tests and report limitations. I distinguish working features from simulations, concepts and roadmap items.
 
 ## Contact
 
