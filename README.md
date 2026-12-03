@@ -1,47 +1,47 @@
 # Md Tanvir Ahammed Tonmoy
 
-**Backend & Systems Development · Software Architecture · Security-Minded Prototypes**
+**AI & Technology Architect · Python & FastAPI Developer · Systems Builder**
 
-[![EliteAxis CI](https://github.com/tanvirsparklegifts/elite-axis-engine/actions/workflows/python-ci.yml/badge.svg)](https://github.com/tanvirsparklegifts/elite-axis-engine/actions/workflows/python-ci.yml) [![Aetherium browser tests](https://github.com/tanvirsparklegifts/aetherium-vault/actions/workflows/browser-tests.yml/badge.svg)](https://github.com/tanvirsparklegifts/aetherium-vault/actions/workflows/browser-tests.yml) [![AERO-X Go CI](https://github.com/tanvirsparklegifts/aero-x-protocol/actions/workflows/go-ci.yml/badge.svg)](https://github.com/tanvirsparklegifts/aero-x-protocol/actions/workflows/go-ci.yml)
+I design and prototype AI-enabled software, backend systems and secure digital experiences. My work focuses on turning complex ideas into modular, testable implementations with clear technical scope and honest maturity labels.
 
-Independent technology builder based in Bangladesh. I design system concepts and build inspectable software prototypes, with a focus on backend foundations, API design, browser cryptography, and distributed-system simulations.
+**[Portfolio](https://tanvirsparklegifts.github.io/) · [LinkedIn](https://linkedin.com/in/tanvirahammedtonmoy98) · [GitHub](https://github.com/tanvirsparklegifts)**
 
-- **Portfolio:** https://tanvirsparklegifts.github.io/
-- **GitHub:** https://github.com/tanvirsparklegifts
-- **Location:** Bangladesh
-- **Collaboration:** Open to remote junior engineering opportunities, technical implementation work, open-source collaboration, and architecture discussions.
+Based in Bangladesh · Open to remote opportunities and technical collaboration.
 
-## Technical focus
+## Focus areas
 
-- Python and FastAPI application foundations
-- REST API design and configuration management
-- Go-based in-process systems simulations
-- Browser cryptography with the Web Crypto API
-- AES-GCM, PBKDF2, and security-conscious prototype design
-- Automated testing with pytest and Playwright
-- GitHub Actions CI foundations
-- System documentation and architecture communication
+- AI application architecture and agent-workflow concepts
+- Python, FastAPI and REST API foundations
+- Software architecture and modular system design
+- Web3 and blockchain-related protocol exploration
+- Browser cryptography and security-minded prototypes
+- Automated testing, CI and technical documentation
 
 ## Selected projects
 
-| Project | Evidence | Maturity |
+| Project | What it demonstrates | Status |
 |---|---|---|
-| [Aetherium Vault](https://github.com/tanvirsparklegifts/aetherium-vault) | Browser-side PBKDF2 key derivation and AES-256-GCM encryption/decryption using Web Crypto API; Playwright UI tests | Educational prototype / live demo |
-| [AERO-X Protocol](https://github.com/tanvirsparklegifts/aero-x-protocol) | Go simulation of telemetry state, agent heartbeats, orchestration checks, and in-memory priority queues | Architecture prototype |
-| [EliteAxis Global Engine](https://github.com/tanvirsparklegifts/elite-axis-engine) | FastAPI application baseline, environment configuration, secret validation, API smoke tests | Early development |
-| [Portfolio](https://github.com/tanvirsparklegifts/tanvirsparklegifts.github.io) | Responsive static portfolio and project documentation | Published |
+| [AETHERON AI](https://github.com/tanvirsparklegifts/aetheron-ai) | AI assistant and cloud-agent development | In development |
+| [Aetherium Vault](https://github.com/tanvirsparklegifts/aetherium-vault) · [Live demo](https://tanvirsparklegifts.github.io/aetherium-vault/) | Browser-side PBKDF2 key derivation and AES-256-GCM using the Web Crypto API | Educational prototype |
+| [BLACK LOTUS · NOIR](https://github.com/tanvirsparklegifts/black-lotus-noir) | AI-assisted multilingual investigation experience | Prototype |
+| [AERO-X Protocol](https://github.com/tanvirsparklegifts/aero-x-protocol) | Go-based simulation of telemetry state, agent heartbeats and orchestration checks | Architecture prototype |
+| [EliteAxis Global Engine](https://github.com/tanvirsparklegifts/elite-axis-engine) | FastAPI backend foundation and configuration/security checks | Early development |
 
-## How I work
+## Engineering approach
 
-I prefer explicit assumptions, small verifiable milestones, readable code, reproducible tests, automated checks, and honest project-status reporting. I distinguish implemented functionality from simulations, design proposals, and future roadmap items.
+I work in verifiable milestones: clarify requirements, document assumptions, design the system, implement a focused scope, run tests and report limitations. I distinguish working features from simulations, concepts and roadmap items.
 
-## Current learning and exploration
+## Technology
 
-AI-enabled application architecture, multi-agent workflow concepts, FinTech system design, and security engineering. These are exploration areas; they should not be read as claims of production deployment or audited expertise.
+**Backend:** Python · FastAPI · Go · REST APIs  
+**Frontend & Web:** JavaScript · HTML · CSS · Web Crypto API  
+**Security & Quality:** AES-GCM · PBKDF2 · pytest · Playwright  
+**Delivery:** Git · GitHub Actions · CI fundamentals
 
 ## Contact
 
-- **Portfolio contact:** https://tanvirsparklegifts.github.io/#contact
+- **Portfolio:** https://tanvirsparklegifts.github.io/
 - **LinkedIn:** https://linkedin.com/in/tanvirahammedtonmoy98
+- **Project enquiries:** Use the contact section on my portfolio.
 
 *Building useful systems, one verifiable step at a time.*
